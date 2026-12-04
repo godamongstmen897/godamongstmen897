@@ -2,7 +2,7 @@
 
 &nbsp;
 
-I build on **Stellar's Soroban** and **Celo**: contracts that move money between people who don't have to trust each other. I also do the less glamorous half, which is Docker, CI/CD and AWS, because a contract is only as safe as the way it's shipped. I'm studying **Cyber Security** too, which makes me paranoid about my own code, and that's on purpose.
+I'm a **Cloud & DevOps engineer** and blockchain developer. I build on **Stellar's Soroban** and **Celo**: contracts that move money between people who don't have to trust each other. On the cloud side I run the infrastructure under them, with Docker, CI/CD and AWS, because a contract is only as safe as the way it's shipped. I'm studying **Cyber Security** too, which makes me paranoid about my own code, and that's on purpose.
 
 &nbsp;
 
