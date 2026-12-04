@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-labelledby="t">
-<title id="t">Douglas Francis: two constellations. On-chain: Milestone Escrow and TapRush. DevOps labs: todo-lab in Rust and todo-lab with MySQL.</title>
+<title id="t">Douglas Francis, Cloud and DevOps engineer: two constellations. On-chain: Milestone Escrow and TapRush. DevOps labs: todo-lab in Rust and todo-lab with MySQL.</title>
 <style>
 .tw{animation:tw ease-in-out infinite alternate}
 @keyframes tw{from{opacity:.12}to{opacity:.9}}
@@ -113,11 +113,12 @@
 <g class="fade" style="animation-delay:0.8s"><text x="806" y="100" text-anchor="start" class="lbl">TAPRUSH</text><text x="806" y="115" text-anchor="start" class="sub">celo game</text></g>
 <g class="fade" style="animation-delay:2.0s"><text x="596" y="296" text-anchor="end" class="lbl">TODO-LAB / RUST</text><text x="596" y="311" text-anchor="end" class="sub">rust api · docker</text></g>
 <g class="fade" style="animation-delay:2.2s"><text x="870" y="292" text-anchor="end" class="lbl">TODO-LAB / MYSQL</text><text x="870" y="307" text-anchor="end" class="sub">mysql · compose</text></g>
-<text x="56" y="124" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:4px" fill="#F3C969">GM, I&#8217;M</text>
-<text x="52" y="182" style="font-family:Georgia, 'Times New Roman', serif;font-size:54px" fill="#F5F1E6">Douglas Francis</text>
-<text x="56" y="224" style="font-family:Georgia, 'Times New Roman', serif;font-size:17px;font-style:italic" fill="#AEB8D8">I write smart contracts that hold other people&#8217;s</text>
-<text x="56" y="248" style="font-family:Georgia, 'Times New Roman', serif;font-size:17px;font-style:italic" fill="#AEB8D8">money, and the pipelines that ship them safely.</text>
-<line x1="56" y1="286" x2="96" y2="286" stroke="#F3C969"/>
-<text x="56" y="314" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:1px" fill="#8390B5">RUST · SOROBAN · SOLIDITY · DOCKER · CI/CD · AWS</text>
-<text x="56" y="336" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:1px" fill="#8390B5">OSS MAINTAINER · CYBER SECURITY STUDENT</text>
+<text x="56" y="108" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:4px" fill="#F3C969">GM, I&#8217;M</text>
+<text x="52" y="164" style="font-family:Georgia, 'Times New Roman', serif;font-size:54px" fill="#F5F1E6">Douglas Francis</text>
+<text x="56" y="196" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12.5px;letter-spacing:2px;font-weight:700" fill="#F3C969">CLOUD &amp; DEVOPS ENGINEER · BLOCKCHAIN DEV</text>
+<text x="56" y="236" style="font-family:Georgia, 'Times New Roman', serif;font-size:17px;font-style:italic" fill="#AEB8D8">I write smart contracts that hold other people&#8217;s</text>
+<text x="56" y="260" style="font-family:Georgia, 'Times New Roman', serif;font-size:17px;font-style:italic" fill="#AEB8D8">money, and the pipelines that ship them safely.</text>
+<line x1="56" y1="292" x2="96" y2="292" stroke="#F3C969"/>
+<text x="56" y="320" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:1px" fill="#8390B5">AWS · DOCKER · CI/CD · RUST · SOROBAN · SOLIDITY</text>
+<text x="56" y="342" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:12px;letter-spacing:1px" fill="#8390B5">OSS MAINTAINER · CYBER SECURITY STUDENT</text>
 </svg>
