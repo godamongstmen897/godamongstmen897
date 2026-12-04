@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 226" role="img" aria-labelledby="t">
+<title id="t">TapRush: A tap-speed reaction game. Pay the G$ entry fee, top the weekly leaderboard, take the prize pool.</title>
+<style>
+.tw{animation:tw ease-in-out infinite alternate}
+@keyframes tw{from{opacity:.12}to{opacity:.9}}
+.edge{fill:none;stroke:#F3C969;stroke-opacity:.5;stroke-width:1;stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.2s ease-out forwards}
+.faint{stroke-opacity:.22}
+@keyframes draw{to{stroke-dashoffset:0}}
+.fade{opacity:0;animation:in .8s ease forwards}
+@keyframes in{to{opacity:1}}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 3.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{transform:scale(1);opacity:.18}50%{transform:scale(1.6);opacity:.32}}
+.lbl{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:11.5px;letter-spacing:2px;fill:#E9EDF9}
+.sub{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:10.5px;fill:#8390B5}
+.cap{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:10px;letter-spacing:3px;fill:#F3C969}
+.shoot{animation:shoot 9s linear 2s infinite;opacity:0}
+@keyframes shoot{0%{transform:translate(0,0);opacity:0}2%{opacity:1}9%{transform:translate(-260px,140px);opacity:0}100%{opacity:0}}
+</style><defs><radialGradient id="bg" cx="72%" cy="30%" r="85%"><stop offset="0" stop-color="#1B2550"/><stop offset=".55" stop-color="#0C1230"/><stop offset="1" stop-color="#05081A"/></radialGradient>
+<linearGradient id="tail" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="4"/></filter></defs>
+<rect x=".5" y=".5" width="439" height="225" rx="16" fill="url(#bg)" stroke="#2A3566"/>
+<circle cx="209" cy="149" r="1" fill="#fff" class="tw" style="animation-duration:3.0s;animation-delay:0.1s"/>
+<circle cx="165" cy="62" r="1" fill="#fff" class="tw" style="animation-duration:4.9s;animation-delay:3.0s"/>
+<circle cx="246" cy="149" r="0.8" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:1.8s"/>
+<circle cx="149" cy="48" r="1.3" fill="#fff" class="tw" style="animation-duration:5.4s;animation-delay:0.4s"/>
+<circle cx="302" cy="76" r="1" fill="#fff" class="tw" style="animation-duration:5.3s;animation-delay:0.4s"/>
+<circle cx="404" cy="185" r="1.3" fill="#fff" class="tw" style="animation-duration:3.3s;animation-delay:4.9s"/>
+<circle cx="186" cy="100" r="1" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:2.7s"/>
+<circle cx="388" cy="126" r="0.6" fill="#fff" class="tw" style="animation-duration:4.4s;animation-delay:2.5s"/>
+<circle cx="37" cy="137" r="1.3" fill="#fff" class="tw" style="animation-duration:4.1s;animation-delay:3.0s"/>
+<circle cx="238" cy="145" r="0.6" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:4.9s"/>
+<circle cx="292" cy="81" r="1" fill="#fff" class="tw" style="animation-duration:5.5s;animation-delay:1.9s"/>
+<circle cx="136" cy="57" r="1" fill="#fff" class="tw" style="animation-duration:3.8s;animation-delay:2.6s"/>
+<circle cx="356" cy="113" r="0.6" fill="#fff" class="tw" style="animation-duration:3.8s;animation-delay:4.3s"/>
+<circle cx="14" cy="6" r="1" fill="#fff" class="tw" style="animation-duration:2.7s;animation-delay:1.0s"/>
+<circle cx="267" cy="170" r="0.8" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:3.5s"/>
+<circle cx="16" cy="62" r="1" fill="#fff" class="tw" style="animation-duration:4.6s;animation-delay:3.6s"/>
+<circle cx="226" cy="83" r="1" fill="#fff" class="tw" style="animation-duration:3.5s;animation-delay:2.4s"/>
+<circle cx="422" cy="109" r="0.8" fill="#fff" class="tw" style="animation-duration:4.1s;animation-delay:2.7s"/>
+<circle cx="80" cy="173" r="0.8" fill="#fff" class="tw" style="animation-duration:5.7s;animation-delay:0.0s"/>
+<circle cx="118" cy="174" r="1" fill="#fff" class="tw" style="animation-duration:3.1s;animation-delay:4.0s"/>
+<circle cx="221" cy="56" r="0.6" fill="#fff" class="tw" style="animation-duration:5.9s;animation-delay:5.0s"/>
+<circle cx="222" cy="5" r="1" fill="#fff" class="tw" style="animation-duration:5.6s;animation-delay:3.3s"/>
+<path d="M330 76 L360 36" pathLength="1" class="edge" style="animation-delay:0.30s"/><path d="M360 36 L394 62" pathLength="1" class="edge" style="animation-delay:0.55s"/><path d="M394 62 L410 26" pathLength="1" class="edge" style="animation-delay:0.80s"/><g class="fade" style="animation-delay:0.2s"><circle cx="330" cy="76" r="11" fill="#F3C969" filter="url(#glow)" class="pulse"/><circle cx="330" cy="76" r="4.5" fill="#FFE6A3"/></g><circle cx="360" cy="36" r="2" fill="#DDE3F7" class="fade" style="animation-delay:0.3s"/><circle cx="394" cy="62" r="2" fill="#DDE3F7" class="fade" style="animation-delay:0.5s"/><circle cx="410" cy="26" r="2" fill="#DDE3F7" class="fade" style="animation-delay:0.6s"/>
+<text x="28" y="40" class="cap">ON-CHAIN · CELO MAINNET</text>
+<text x="28" y="72" style="font-family:Georgia, 'Times New Roman', serif;font-size:26px" fill="#F5F1E6">TapRush</text>
+<text x="28" y="98" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:13.5px" fill="#AEB8D8">A tap-speed reaction game. Pay the G$</text><text x="28" y="118" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:13.5px" fill="#AEB8D8">entry fee, top the weekly leaderboard,</text><text x="28" y="138" style="font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif;font-size:13.5px" fill="#AEB8D8">take the prize pool.</text>
+<rect x="28" y="156" width="76" height="22" rx="11" fill="none" stroke="#F3C969" stroke-opacity=".45"/><text x="66" y="171" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:10.5px;letter-spacing:1px" fill="#F3C969">SOLIDITY</text><rect x="111.6" y="156" width="47" height="22" rx="11" fill="none" stroke="#F3C969" stroke-opacity=".45"/><text x="135" y="171" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:10.5px;letter-spacing:1px" fill="#F3C969">CELO</text><rect x="166.39999999999998" y="156" width="32" height="22" rx="11" fill="none" stroke="#F3C969" stroke-opacity=".45"/><text x="183" y="171" text-anchor="middle" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:10.5px;letter-spacing:1px" fill="#F3C969">G$</text>
+<text x="28" y="206" style="font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace;font-size:10px" fill="#8390B5">live at taprush.me ↗</text>
+</svg>
