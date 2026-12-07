@@ -9,7 +9,7 @@ I'm a **Cloud & DevOps engineer** and blockchain developer. I build on **Stellar
 #### ✦ &nbsp;On-chain
 
 <a href="https://github.com/Goldii-locks"><img src="./card-milestone.svg" width="49%" alt="Milestone Escrow: trustless milestone escrow on Stellar Soroban" /></a>
-<a href="https://taprush.me"><img src="./card-taprush.svg" width="49%" alt="TapRush: tap-speed reaction game on Celo mainnet with a G$ prize pool" /></a>
+<a href="[https://taprush.me](https://github.com/godamongstmen897/Taprush)"><img src="./card-taprush.svg" width="49%" alt="TapRush: tap-speed reaction game on Celo mainnet with a G$ prize pool" /></a>
 
 #### ✦ &nbsp;DevOps labs
 
