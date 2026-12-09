@@ -1,4 +1,4 @@
-<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/64a0dc3a-eb47-48a3-8ea4-5141bf0fa9cb" /><img src="./header.svg" width="100%" alt="Douglas Francis: a star map with two constellations. On-chain: Milestone Escrow and TapRush. DevOps labs: todo-lab in Rust and todo-lab with MySQL." />
+<img src="./header.svg" width="100%" alt="Douglas Francis: a star map with two constellations. On-chain: Milestone Escrow and TapRush. DevOps labs: todo-lab in Rust and todo-lab with MySQL." />
 
 &nbsp;
 
